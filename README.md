@@ -40,6 +40,7 @@ A curated list of tools, simulators, talent planners, addons, combat-table refer
 - [BigWigs](https://github.com/BigWigsMods/BigWigs) - Lightweight modular boss encounter alerts and timers.
 - [AtlasLootClassic](https://github.com/Hoizame/AtlasLootClassic) - In-game browser for dungeon, raid, PvP, and reputation loot tables.
 - [ClassicCastbars](https://github.com/wardz/ClassicCastbars) - Adds target and nameplate cast bars to the Classic interface.
+- [RuneLingo](https://github.com/senbuilds/wow-chat-translator) - Translates in-game chat between the nine client languages in real time, using an addon together with a companion app for Windows and macOS.
 
 ## Quick Reference: Level 60 Raid Caps
 
