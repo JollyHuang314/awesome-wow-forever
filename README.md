@@ -29,6 +29,7 @@ A curated list of tools, simulators, talent planners, addons, combat-table refer
 - [Warcraft Logs Classic](https://vanilla.warcraftlogs.com/) - Combat log upload, raid parsing, and encounter replay analysis.
 - [Petopia Classic](https://www.wow-petopia.com/classic/) - Complete Level 60 Hunter pet guide covering pet families, attack speeds, diets, and trainable abilities.
 - [Icy Veins WoW Classic](https://www.icy-veins.com/wow-classic/) - Leveling guides, profession walkthroughs, and raid encounter overviews.
+- [SeeMeta WoW Forever](https://seemeta.com/en/wow-forever/tier-list) - Raid tier list based on recent player logs, BiS gear by class and spec, profession recipes, and a talent calculator.
 - [CurseForge WoW Addons](https://www.curseforge.com/wow/addons) - Main directory for downloading and updating Classic addons.
 
 ## Open-Source Addons
